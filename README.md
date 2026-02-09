@@ -51,6 +51,27 @@ Bank-System/
 │── Users.txt          # Database for authorized users
 └── README.md          # Documentation
 
+---
+
+## How to Run
+Option 1: Using Command Line (Recommended)
+ 
+  # Navigate to the project directory
+  cd Bank_System
+  
+  # Compile the project
+  g++ main.cpp Client.cpp -o BankSystem
+  
+  # Run the application
+  ./BankSystem
+  
+Option 2: Using Visual Studio
+  1-​Open Visual Studio and create a new Empty Project.
+  2-​Add main.cpp, Client.h, and Client.cpp to the Source/Header files.
+  3-​Press F5 to build and run
+
+  ---
+
 ##  System Logic Flow
   * ​Login Screen: User enters Username & Password.
   * ​Validation: System checks Users.txt.
